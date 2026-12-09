@@ -3,37 +3,138 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="NoTime imagine et développe des applications numériques.">
-<title>NoTime — Des idées qui prennent vie</title>
+<meta name="theme-color" content="#090a0d">
+<meta name="description" content="NoTime imagine des expériences numériques utiles. Découvrez Quickute, notre projet d'application de recommandations d'accessoires de mode.">
+<title>NoTime — Innovation numérique</title>
 <style>
+:root{color-scheme:dark;--bg:#090a0d;--panel:#13151b;--text:#f5f5f2;--muted:#a5a7b0;--line:#292c35;--accent:#d9c6a0}
 *{box-sizing:border-box}
-body{margin:0;background:#101114;color:#f5f5f5;font-family:Arial,sans-serif;line-height:1.7}
-header,main,footer{width:min(900px,90%);margin:auto}
-header{padding:38px 0}
-.logo{font-size:30px;font-weight:bold;letter-spacing:3px}
-main{padding:85px 0}
-.intro{color:#aaa;text-transform:uppercase;letter-spacing:4px}
-h1{font-size:clamp(42px,8vw,72px);line-height:1.1}
-h2{font-size:28px}
-p{color:#c5c5c5;font-size:18px}
-.project{margin-top:65px;padding:30px;border:1px solid #383a40;border-radius:16px;background:#191b20}
-.status{display:inline-block;padding:6px 12px;border-radius:20px;background:#30343b;color:#ddd;font-size:13px}
-footer{padding:30px 0;border-top:1px solid #383a40;color:#888;font-size:14px}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.7}
+a{color:inherit}
+.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+header{padding:24px 0;border-bottom:1px solid var(--line)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.logo{font-size:27px;font-weight:800;letter-spacing:4px;text-decoration:none}
+.navlinks{display:flex;gap:25px;flex-wrap:wrap}
+.navlinks a{font-size:13px;color:var(--muted);text-decoration:none}
+.hero{padding:100px 0 90px}
+.eyebrow{color:var(--accent);font-size:12px;letter-spacing:4px;text-transform:uppercase}
+h1{font-size:clamp(42px,8vw,76px);line-height:1.08;letter-spacing:-3px;max-width:850px;margin:25px 0}
+.lead{font-size:19px;color:var(--muted);max-width:690px}
+.section{padding:75px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(30px,5vw,46px);line-height:1.15;letter-spacing:-1px;margin:12px 0 20px}
+h3{font-size:21px;margin:0 0 12px}
+p{color:var(--muted);margin:10px 0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:30px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:28px}
+.tag{display:inline-block;color:var(--accent);border:1px solid #665a43;border-radius:30px;padding:5px 12px;font-size:12px;letter-spacing:1px}
+.number{color:var(--accent);font-size:13px;letter-spacing:2px}
+.cta{display:inline-block;margin-top:20px;padding:12px 19px;border:1px solid var(--accent);border-radius:30px;text-decoration:none;color:var(--text)}
+.cta:hover{background:var(--accent);color:#111}
+footer{padding:35px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+@media(max-width:650px){.wrap{width:min(100% - 32px,1080px)}.hero{padding:70px 0}.grid{grid-template-columns:1fr}.navlinks{gap:12px}.navlinks a{font-size:12px}.section{padding:55px 0}h1{letter-spacing:-2px}}
 </style>
 </head>
 <body>
-<header><div class="logo">NoTime</div></header>
+<header>
+<div class="wrap">
+<nav>
+<a class="logo" href="#accueil">NoTime.</a>
+<div class="navlinks">
+<a href="#vision">Notre vision</a>
+<a href="#quickute">Quickute</a>
+<a href="#partenaires">Partenariats</a>
+</div>
+</nav>
+</div>
+</header>
 <main>
-<div class="intro">Innovation numérique</div>
+<section class="hero wrap" id="accueil">
+<div class="eyebrow">Innovation numérique</div>
 <h1>Des idées qui prennent vie.</h1>
-<p>NoTime imagine et développe des applications numériques utiles, accessibles et pensées pour simplifier le quotidien.</p>
-<section class="project">
-<span class="status">En cours de développement</span>
+<p class="lead">NoTime imagine et développe des expériences numériques utiles, accessibles et pensées pour simplifier le quotidien.</p>
+<a class="cta" href="#quickute">Découvrir notre premier projet</a>
+</section>
+<section class="section" id="vision">
+<div class="wrap">
+<div class="eyebrow">Notre vision</div>
+<h2>La technologie doit être utile, simple et humaine.</h2>
+<p class="lead">Nous développons des projets numériques qui partent d'un besoin concret et cherchent à apporter une réponse claire, pratique et agréable à utiliser.</p>
+</div>
+</section>
+<section class="section" id="quickute">
+<div class="wrap">
+<div class="eyebrow">Notre premier projet</div>
 <h2>Quickute</h2>
-<p>Notre première application : une expérience de conseil en accessoires de mode, conçue pour accompagner chaque tenue avec des suggestions adaptées à son style.</p>
-<p>Quickute est actuellement en développement. Sa disponibilité sera annoncée prochainement.</p>
+<p class="lead">Le style, avec les bons détails.</p>
+<div class="grid">
+<div class="card">
+<span class="tag">En développement</span>
+<h3 style="margin-top:20px">Une tenue. Des possibilités.</h3>
+<p>Quickute est un projet d'application mobile qui a pour ambition de proposer des accessoires adaptés à une tenue déjà choisie, en tenant compte de son style, de ses couleurs et des préférences de l'utilisateur.</p>
+</div>
+<div class="card">
+<span class="number">01 — L'IDÉE</span>
+<h3>Respecter le style de chacun.</h3>
+<p>L'objectif est d'accompagner les choix de l'utilisateur, sans transformer sa tenue, avec des suggestions d'accessoires cohérentes et faciles à explorer.</p>
+</div>
+<div class="card">
+<span class="number">02 — LES UNIVERS</span>
+<h3>La mode et les accessoires.</h3>
+<p>Sacs, bijoux, montres, chaussures, ceintures, foulards, chapeaux, lunettes et autres accessoires de mode.</p>
+</div>
+<div class="card">
+<span class="number">03 — LE PARCOURS</span>
+<h3>Découvrir, comparer, choisir.</h3>
+<p>Le projet prévoit de présenter des produits de partenaires avec leurs informations commerciales et des liens permettant de poursuivre l'achat sur le site du marchand.</p>
+</div>
+</div>
+<p style="margin-top:25px"><span class="tag">Projet en développement — lancement envisagé en France</span></p>
+</div>
+</section>
+<section class="section" id="partenaires">
+<div class="wrap">
+<div class="eyebrow">Écosystème & collaborations</div>
+<h2>Construisons les bonnes collaborations.</h2>
+<p class="lead">NoTime souhaite échanger avec des réseaux d'affiliation, des marques et des distributeurs de mode et d'accessoires afin d'étudier des collaborations adaptées au développement de Quickute.</p>
+<div class="grid">
+<div class="card">
+<h3>Réseaux d'affiliation</h3>
+<p>Nous souhaitons étudier l'accès à des catalogues produits, des flux marchands et des liens partenaires pour présenter des offres disponibles et vérifiables.</p>
+</div>
+<div class="card">
+<h3>Marques & distributeurs</h3>
+<p>Nous souhaitons explorer des collaborations permettant de valoriser les produits et de faciliter leur découverte par des utilisateurs intéressés.</p>
+</div>
+</div>
+<p style="margin-top:28px">Le projet est actuellement en phase de développement et de recherche de partenaires. Aucune collaboration commerciale n'est annoncée comme déjà conclue.</p>
+</div>
+</section>
+<section class="section">
+<div class="wrap">
+<div class="eyebrow">Notre engagement</div>
+<h2>Des recommandations transparentes.</h2>
+<p>Le modèle envisagé repose sur des liens vers les sites des marchands partenaires. Les achats, lorsqu'ils ont lieu, sont réalisés directement auprès de ces marchands. Quickute n'a pas vocation à encaisser les paiements des achats réalisés sur leurs sites.</p>
+<p>Les informations sur les produits, leur prix et leur disponibilité devront être issues des données communiquées par les marchands et vérifiées avant leur présentation.</p>
+</div>
+</section>
+<section class="section" id="contact">
+<div class="wrap">
+<div class="eyebrow">NoTime</div>
+<h2>Un projet, une idée, un partenariat ?</h2>
+<p>Nous sommes ouverts aux échanges autour de Quickute et des futurs projets NoTime.</p>
+<p>Pour le moment, notre canal public de présentation est notre espace GitHub.</p>
+<a class="cta" href="https://github.com/NJ-83/NoTime" target="_blank" rel="noopener noreferrer">Découvrir le projet NoTime</a>
+</div>
 </section>
 </main>
-<footer>© 2026 NoTime — Tous droits réservés.</footer>
+<footer>
+<div class="wrap">
+<strong>NoTime</strong> — Innovation numérique<br>
+Quickute by NoTime · Projet en développement<br>
+© 2026 NoTime. Tous droits réservés.
+</div>
+</footer>
 </body>
 </html>
