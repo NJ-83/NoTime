@@ -4,137 +4,507 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#090a0d">
-<meta name="description" content="NoTime imagine des expériences numériques utiles. Découvrez Quickute, notre projet d'application de recommandations d'accessoires de mode.">
-<title>NoTime — Innovation numérique</title>
+<meta name="description" content="NoTime développe Quickute, une expérience de recommandations d'accessoires de mode. Partenariats marques, distributeurs et catalogues produits.">
+<title>NoTime — Quickute | Le style, avec les bons détails</title>
+
 <style>
-:root{color-scheme:dark;--bg:#090a0d;--panel:#13151b;--text:#f5f5f2;--muted:#a5a7b0;--line:#292c35;--accent:#d9c6a0}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.7}
-a{color:inherit}
-.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
-header{padding:24px 0;border-bottom:1px solid var(--line)}
-nav{display:flex;justify-content:space-between;align-items:center;gap:20px}
-.logo{font-size:27px;font-weight:800;letter-spacing:4px;text-decoration:none}
-.navlinks{display:flex;gap:25px;flex-wrap:wrap}
-.navlinks a{font-size:13px;color:var(--muted);text-decoration:none}
-.hero{padding:100px 0 90px}
-.eyebrow{color:var(--accent);font-size:12px;letter-spacing:4px;text-transform:uppercase}
-h1{font-size:clamp(42px,8vw,76px);line-height:1.08;letter-spacing:-3px;max-width:850px;margin:25px 0}
-.lead{font-size:19px;color:var(--muted);max-width:690px}
-.section{padding:75px 0;border-top:1px solid var(--line)}
-h2{font-size:clamp(30px,5vw,46px);line-height:1.15;letter-spacing:-1px;margin:12px 0 20px}
-h3{font-size:21px;margin:0 0 12px}
-p{color:var(--muted);margin:10px 0}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:30px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:28px}
-.tag{display:inline-block;color:var(--accent);border:1px solid #665a43;border-radius:30px;padding:5px 12px;font-size:12px;letter-spacing:1px}
-.number{color:var(--accent);font-size:13px;letter-spacing:2px}
-.cta{display:inline-block;margin-top:20px;padding:12px 19px;border:1px solid var(--accent);border-radius:30px;text-decoration:none;color:var(--text)}
-.cta:hover{background:var(--accent);color:#111}
-footer{padding:35px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
-@media(max-width:650px){.wrap{width:min(100% - 32px,1080px)}.hero{padding:70px 0}.grid{grid-template-columns:1fr}.navlinks{gap:12px}.navlinks a{font-size:12px}.section{padding:55px 0}h1{letter-spacing:-2px}}
+:root {
+  --bg:#08090c;
+  --panel:#12151a;
+  --panel2:#191c22;
+  --gold:#e5bd78;
+  --gold2:#f6dba9;
+  --white:#f8f6f1;
+  --muted:#b6b5b2;
+  --line:#34343a;
+  --max:1160px;
+}
+* {box-sizing:border-box}
+html {scroll-behavior:smooth;scroll-padding-top:90px}
+body {
+ margin:0;
+ background:
+ radial-gradient(ellipse at 82% 9%,#392d1d35,transparent 28%),
+ radial-gradient(ellipse at 10% 55%,#a27a3510,transparent 30%),
+ var(--bg);
+ color:var(--white);
+ font-family:Inter,Arial,Helvetica,sans-serif;
+ line-height:1.65;
+}
+a {color:inherit}
+.wrap {width:min(var(--max),calc(100% - 44px));margin:auto}
+header {
+ position:sticky;top:0;z-index:10;
+ background:#090a0deF;
+ backdrop-filter:blur(16px);
+ border-bottom:1px solid #ffffff15;
+}
+nav {
+ min-height:76px;
+ display:flex;align-items:center;
+ justify-content:space-between;gap:25px;
+}
+.logo {
+ font-size:30px;font-weight:850;
+ letter-spacing:-1.6px;text-decoration:none;
+}
+.logo span,.gold {color:var(--gold)}
+.navlinks {display:flex;gap:29px;align-items:center}
+.navlinks a {
+ text-decoration:none;color:#d0cfcc;
+ font-size:13px;transition:.2s;
+}
+.navlinks a:hover {color:var(--gold)}
+.nav-cta {
+ border:1px solid #b8945e;
+ border-radius:30px;padding:9px 16px;
+}
+.hero {
+ min-height:490px;
+ display:flex;align-items:center;
+ position:relative;overflow:hidden;
+ padding:90px 0 95px;
+}
+.hero:after {
+ content:"";position:absolute;
+ width:520px;height:520px;border-radius:50%;
+ border:1px solid #d6ad6a30;
+ right:-240px;top:-260px;
+ box-shadow:0 0 90px #d9ad6120;
+ pointer-events:none;
+}
+.hero-copy {max-width:780px;position:relative;z-index:1}
+.eyebrow {
+ color:var(--gold);font-size:12px;
+ font-weight:800;letter-spacing:3px;
+ text-transform:uppercase;
+}
+h1 {
+ font-size:clamp(48px,7vw,82px);
+ line-height:1.04;letter-spacing:-3.5px;
+ margin:22px 0;max-width:850px;
+}
+.lead {font-size:18px;color:var(--muted);max-width:720px}
+.actions {display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.btn {
+ display:inline-flex;align-items:center;
+ justify-content:center;gap:12px;
+ padding:13px 22px;border-radius:40px;
+ text-decoration:none;font-size:14px;font-weight:750;
+ transition:.25s;
+}
+.btn-gold {background:linear-gradient(120deg,#d9ae69,#f1d49e);color:#17130d}
+.btn-gold:hover {transform:translateY(-3px);box-shadow:0 9px 28px #d6a85835}
+.btn-outline {border:1px solid var(--gold);color:var(--gold)}
+.btn-outline:hover {background:#d9ae6918}
+.section {padding:85px 0;border-top:1px solid var(--line)}
+.section-head {max-width:800px;margin-bottom:38px}
+h2 {
+ font-size:clamp(32px,5vw,51px);
+ line-height:1.13;letter-spacing:-1.7px;
+ margin:13px 0 19px;
+}
+h3 {font-size:20px;line-height:1.3;margin:10px 0}
+p {color:var(--muted);margin:10px 0}
+.vision {max-width:850px}
+.vision h2 {max-width:850px}
+.project-grid {
+ display:grid;grid-template-columns:.75fr 1.25fr;
+ gap:45px;align-items:center;
+}
+.project-copy h2 {font-size:clamp(48px,6vw,68px);margin:10px 0}
+.project-copy h3 {font-size:21px}
+.project-image {
+ position:relative;
+ border:1px solid #716044;
+ border-radius:22px;
+ padding:10px;
+ background:linear-gradient(145deg,#22252a,#0d0f12);
+ box-shadow:0 25px 80px #000b,0 0 45px #d9ae6918;
+}
+.project-image:before {
+ content:"";position:absolute;inset:-1px;
+ border-radius:22px;
+ background:linear-gradient(120deg,#e9c98740,transparent 40%,#e9c98730);
+ pointer-events:none;
+}
+.project-image img {
+ display:block;width:100%;height:auto;
+ border-radius:14px;position:relative;
+}
+.cards {
+ display:grid;grid-template-columns:repeat(3,1fr);
+ gap:17px;margin-top:35px;
+}
+.card {
+ border:1px solid #34383e;
+ background:linear-gradient(145deg,#191c22,#101216);
+ border-radius:17px;padding:24px;
+ transition:.25s;
+}
+.card:hover {transform:translateY(-5px);border-color:#b18d59}
+.card-number {
+ color:var(--gold);font-size:12px;
+ font-weight:800;letter-spacing:1.5px;
+}
+.card p {font-size:14px}
+.card-icon {font-size:28px;color:var(--gold)}
+.status {
+ display:table;margin:28px auto 0;
+ border:1px solid #a98754;border-radius:40px;
+ padding:9px 21px;color:#f1d7a8;
+ font-size:13px;text-align:center;
+}
+.process-grid {
+ display:grid;grid-template-columns:repeat(3,1fr);
+ gap:18px;margin-top:35px;
+}
+.process {
+ padding:25px;border-left:2px solid var(--gold);
+ background:#ffffff05;
+}
+.process strong {display:block;margin-bottom:9px}
+.partner-section {
+ position:relative;overflow:hidden;
+ background:radial-gradient(ellipse at 90% 50%,#a77b3220,transparent 38%);
+}
+.partner-grid {
+ display:grid;grid-template-columns:repeat(2,1fr);
+ gap:18px;margin-top:35px;
+}
+.partner-card {
+ padding:28px;border:1px solid #383941;
+ border-radius:18px;
+ background:linear-gradient(145deg,#191c22,#101216);
+}
+.partner-card p {font-size:14px}
+.partner-card ul {padding-left:20px;color:var(--muted);font-size:14px}
+.partner-highlight {
+ margin-top:25px;padding:28px;
+ border:1px solid #9c7948;border-radius:17px;
+ background:#17191e;
+}
+.partner-highlight h3 {color:var(--gold2)}
+.contact-box {
+ padding:40px;
+ border:1px solid #9c7948;border-radius:22px;
+ background:radial-gradient(ellipse at 90% 10%,#49351c55,transparent 55%),#13161b;
+}
+.contact-email {
+ display:inline-block;margin-top:18px;
+ padding:14px 23px;border:1px solid var(--gold);
+ border-radius:40px;color:var(--gold);
+ text-decoration:none;font-weight:750;
+ overflow-wrap:anywhere;
+}
+.contact-email:hover {background:var(--gold);color:#17130d}
+.note {font-size:12px;margin-top:18px}
+footer {padding:38px 0;border-top:1px solid var(--line)}
+.footer-row {
+ display:flex;justify-content:space-between;
+ gap:25px;align-items:center;flex-wrap:wrap;
+}
+.footer-links {display:flex;gap:20px;flex-wrap:wrap}
+.footer-links a {color:var(--muted);font-size:13px;text-decoration:none}
+footer p {font-size:12px}
+@media(max-width:800px) {
+ .wrap {width:min(100% - 32px,var(--max))}
+ nav {padding:15px 0;align-items:flex-start;flex-direction:column;gap:12px}
+ .navlinks {gap:16px;flex-wrap:wrap}
+ .hero {min-height:auto;padding:75px 0}
+ h1 {letter-spacing:-2px}
+ .section {padding:60px 0}
+ .project-grid {grid-template-columns:1fr;gap:25px}
+ .cards,.process-grid {grid-template-columns:1fr}
+ .partner-grid {grid-template-columns:1fr}
+ .contact-box {padding:26px}
+ .lead {font-size:16px}
+}
+@media(prefers-reduced-motion:reduce) {
+ html {scroll-behavior:auto}
+ *,*:before,*:after {transition:none!important}
+}
 </style>
 </head>
+
 <body>
 <header>
-<div class="wrap">
-<nav>
-<a class="logo" href="#accueil">NoTime.</a>
-<div class="navlinks">
-<a href="#vision">Notre vision</a>
-<a href="#quickute">Quickute</a>
-<a href="#partenaires">Partenariats</a>
-</div>
-</nav>
-</div>
+ <div class="wrap">
+  <nav>
+   <a class="logo" href="#accueil">NoTime<span>.</span></a>
+   <div class="navlinks">
+    <a href="#vision">Notre vision</a>
+    <a href="#quickute">Quickute</a>
+    <a href="#partenaires">Partenariats</a>
+    <a class="nav-cta" href="#contact">Nous contacter</a>
+   </div>
+  </nav>
+ </div>
 </header>
+
 <main>
 <section class="hero wrap" id="accueil">
-<div class="eyebrow">Innovation numérique</div>
-<h1>Des idées qui prennent vie.</h1>
-<p class="lead">NoTime imagine et développe des expériences numériques utiles, accessibles et pensées pour simplifier le quotidien.</p>
-<a class="cta" href="#quickute">Découvrir notre premier projet</a>
+ <div class="hero-copy">
+  <div class="eyebrow">Innovation numérique · NoTime</div>
+  <h1>Des idées qui prennent vie<span class="gold">.</span></h1>
+  <p class="lead">
+   Nous imaginons des expériences numériques utiles,
+   accessibles et pensées pour simplifier le quotidien.
+   Notre ambition : transformer des idées concrètes en
+   expériences agréables à utiliser.
+  </p>
+  <div class="actions">
+   <a class="btn btn-gold" href="#quickute">Découvrir Quickute <span>→</span></a>
+   <a class="btn btn-outline" href="#partenaires">Devenir partenaire</a>
+  </div>
+ </div>
 </section>
+
 <section class="section" id="vision">
-<div class="wrap">
-<div class="eyebrow">Notre vision</div>
-<h2>La technologie doit être utile, simple et humaine.</h2>
-<p class="lead">Nous développons des projets numériques qui partent d'un besoin concret et cherchent à apporter une réponse claire, pratique et agréable à utiliser.</p>
-</div>
+ <div class="wrap vision">
+  <div class="eyebrow">Notre vision</div>
+  <h2>La technologie doit être utile, simple et humaine.</h2>
+  <p class="lead">
+   Chaque projet commence par un besoin réel.
+   Nous cherchons à créer des réponses claires,
+   pratiques et agréables, en plaçant l'expérience
+   des utilisateurs au centre de nos choix.
+  </p>
+ </div>
 </section>
+
 <section class="section" id="quickute">
-<div class="wrap">
-<div class="eyebrow">Notre premier projet</div>
-<h2>Quickute</h2>
-<p class="lead">Le style, avec les bons détails.</p>
-<div class="grid">
-<div class="card">
-<span class="tag">En développement</span>
-<h3 style="margin-top:20px">Une tenue. Des possibilités.</h3>
-<p>Quickute est un projet d'application mobile qui a pour ambition de proposer des accessoires adaptés à une tenue déjà choisie, en tenant compte de son style, de ses couleurs et des préférences de l'utilisateur.</p>
-</div>
-<div class="card">
-<span class="number">01 — L'IDÉE</span>
-<h3>Respecter le style de chacun.</h3>
-<p>L'objectif est d'accompagner les choix de l'utilisateur, sans transformer sa tenue, avec des suggestions d'accessoires cohérentes et faciles à explorer.</p>
-</div>
-<div class="card">
-<span class="number">02 — LES UNIVERS</span>
-<h3>La mode et les accessoires.</h3>
-<p>Sacs, bijoux, montres, chaussures, ceintures, foulards, chapeaux, lunettes et autres accessoires de mode.</p>
-</div>
-<div class="card">
-<span class="number">03 — LE PARCOURS</span>
-<h3>Découvrir, comparer, choisir.</h3>
-<p>Le projet prévoit de présenter des produits de partenaires avec leurs informations commerciales et des liens permettant de poursuivre l'achat sur le site du marchand.</p>
-</div>
-</div>
-<p style="margin-top:25px"><span class="tag">Projet en développement — lancement envisagé en France</span></p>
-</div>
+ <div class="wrap">
+  <div class="eyebrow">Notre premier projet</div>
+  <div class="project-grid">
+   <div class="project-copy">
+    <div class="eyebrow gold">Une nouvelle expérience mode</div>
+    <h2>Quickute<span class="gold">.</span></h2>
+    <h3>Le style, avec les bons détails.</h3>
+    <p>
+     Et si trouver les bons accessoires devenait plus simple ?
+     Quickute est un projet d'application mobile qui imagine
+     des recommandations d'accessoires adaptées à une tenue
+     déjà choisie, à son style, à ses couleurs et aux préférences
+     de chacun.
+    </p>
+    <p>
+     La tenue reste au centre. Les accessoires viennent
+     la compléter, sans imposer un nouveau style.
+    </p>
+    <a class="btn btn-outline" href="#fonctionnement">Découvrir le concept →</a>
+   </div>
+   <div class="project-image">
+    <img
+     src="assets/quickute-visuels.png"
+     alt="Présentation de Quickute : votre tenue, vos préférences et des suggestions d'accessoires"
+     loading="eager">
+   </div>
+  </div>
+
+  <div class="cards">
+   <article class="card">
+    <div class="card-number">01 — L'IDÉE</div>
+    <div class="card-icon">♧</div>
+    <h3>Respecter le style de chacun.</h3>
+    <p>
+     La tenue choisie reste au centre.
+     Quickute imagine des accessoires qui
+     lui correspondent.
+    </p>
+   </article>
+   <article class="card">
+    <div class="card-number">02 — LES UNIVERS</div>
+    <div class="card-icon">◇</div>
+    <h3>La mode et les accessoires.</h3>
+    <p>
+     Sacs, bijoux, montres, chaussures,
+     ceintures, foulards, chapeaux,
+     lunettes et autres accessoires.
+    </p>
+   </article>
+   <article class="card">
+    <div class="card-number">03 — LE PARCOURS</div>
+    <div class="card-icon">↗</div>
+    <h3>Découvrir, comparer, choisir.</h3>
+    <p>
+     Le projet prévoit de présenter les produits
+     de partenaires et de rediriger vers
+     les sites des marchands.
+    </p>
+   </article>
+  </div>
+  <div class="status">✦ Projet en développement — lancement envisagé en France</div>
+ </div>
 </section>
-<section class="section" id="partenaires">
-<div class="wrap">
-<div class="eyebrow">Écosystème & collaborations</div>
-<h2>Construisons les bonnes collaborations.</h2>
-<p class="lead">NoTime souhaite échanger avec des réseaux d'affiliation, des marques et des distributeurs de mode et d'accessoires afin d'étudier des collaborations adaptées au développement de Quickute.</p>
-<div class="grid">
-<div class="card">
-<h3>Réseaux d'affiliation</h3>
-<p>Nous souhaitons étudier l'accès à des catalogues produits, des flux marchands et des liens partenaires pour présenter des offres disponibles et vérifiables.</p>
-</div>
-<div class="card">
-<h3>Marques & distributeurs</h3>
-<p>Nous souhaitons explorer des collaborations permettant de valoriser les produits et de faciliter leur découverte par des utilisateurs intéressés.</p>
-</div>
-</div>
-<p style="margin-top:28px">Le projet est actuellement en phase de développement et de recherche de partenaires. Aucune collaboration commerciale n'est annoncée comme déjà conclue.</p>
-</div>
+
+<section class="section" id="fonctionnement">
+ <div class="wrap">
+  <div class="section-head">
+   <div class="eyebrow">L'expérience Quickute</div>
+   <h2>Les bons détails font toute la différence.</h2>
+   <p class="lead">
+    Le parcours imaginé pour accompagner l'utilisateur,
+    de sa tenue jusqu'à la découverte de produits adaptés.
+   </p>
+  </div>
+  <div class="process-grid">
+   <article class="process">
+    <div class="card-number">ÉTAPE 01</div>
+    <strong>Votre tenue</strong>
+    <p>L'utilisateur partage une tenue qu'il souhaite compléter.</p>
+   </article>
+   <article class="process">
+    <div class="card-number">ÉTAPE 02</div>
+    <strong>Vos préférences</strong>
+    <p>Il précise son style, ses couleurs et les univers qui l'intéressent.</p>
+   </article>
+   <article class="process">
+    <div class="card-number">ÉTAPE 03</div>
+    <strong>Nos suggestions</strong>
+    <p>Quickute a vocation à présenter des accessoires et produits à découvrir.</p>
+   </article>
+  </div>
+ </div>
 </section>
+
+<section class="section partner-section" id="partenaires">
+ <div class="wrap">
+  <div class="section-head">
+   <div class="eyebrow">Écosystème & collaborations</div>
+   <h2>Construisons les bonnes collaborations<span class="gold">.</span></h2>
+   <p class="lead">
+    Nous souhaitons échanger avec des marques, des distributeurs
+    et des réseaux d'affiliation afin d'étudier les possibilités
+    de collaboration autour du développement de Quickute.
+   </p>
+  </div>
+
+  <div class="partner-grid">
+   <article class="partner-card">
+    <div class="card-number">01 — RÉSEAUX D'AFFILIATION</div>
+    <h3>Connecter les catalogues.</h3>
+    <p>
+     Étudier l'accès à des catalogues produits,
+     des flux marchands et des liens partenaires
+     pour présenter des offres disponibles.
+    </p>
+   </article>
+   <article class="partner-card">
+    <div class="card-number">02 — MARQUES & DISTRIBUTEURS</div>
+    <h3>Valoriser vos collections.</h3>
+    <p>
+     Explorer des collaborations permettant
+     de faire découvrir vos produits à des
+     utilisateurs intéressés par leur univers.
+    </p>
+   </article>
+  </div>
+
+  <div class="partner-highlight">
+   <div class="eyebrow">Catalogues recherchés</div>
+   <h3>Vos produits pourraient enrichir l'expérience Quickute.</h3>
+   <p>
+    Nous souhaitons étudier des catalogues couvrant notamment :
+   </p>
+   <div class="cards">
+    <article class="card">
+     <h3>Sacs & maroquinerie</h3>
+     <p>Sacs à main, sacs à dos, petite maroquinerie.</p>
+    </article>
+    <article class="card">
+     <h3>Bijoux & montres</h3>
+     <p>Bijoux, montres et accessoires de finition.</p>
+    </article>
+    <article class="card">
+     <h3>Accessoires de mode</h3>
+     <p>Lunettes, chaussures, ceintures, foulards et chapeaux.</p>
+    </article>
+   </div>
+   <p>
+    Les intégrations pourront être étudiées selon les solutions
+    disponibles : flux XML, CSV, API ou outils des réseaux partenaires.
+   </p>
+   <a class="btn btn-gold"
+      href="mailto:najette.amara@gmail.com?subject=Partenariat%20catalogue%20produits%20-%20NoTime%20Quickute">
+      Proposer un catalogue →
+   </a>
+  </div>
+  <p class="note">
+   Quickute est en phase de développement et de recherche de partenaires.
+   Aucune collaboration commerciale n'est annoncée comme déjà conclue.
+  </p>
+ </div>
+</section>
+
 <section class="section">
-<div class="wrap">
-<div class="eyebrow">Notre engagement</div>
-<h2>Des recommandations transparentes.</h2>
-<p>Le modèle envisagé repose sur des liens vers les sites des marchands partenaires. Les achats, lorsqu'ils ont lieu, sont réalisés directement auprès de ces marchands. Quickute n'a pas vocation à encaisser les paiements des achats réalisés sur leurs sites.</p>
-<p>Les informations sur les produits, leur prix et leur disponibilité devront être issues des données communiquées par les marchands et vérifiées avant leur présentation.</p>
-</div>
+ <div class="wrap">
+  <div class="section-head">
+   <div class="eyebrow">Un modèle transparent</div>
+   <h2>Une découverte simple, un achat chez le marchand.</h2>
+   <p class="lead">
+    Le modèle envisagé repose sur la présentation de produits
+    partenaires et des liens vers les sites des marchands.
+    Les achats seraient réalisés directement auprès de ces derniers.
+   </p>
+  </div>
+  <div class="cards">
+   <article class="card">
+    <div class="card-number">PRODUITS</div>
+    <h3>Des informations fiables.</h3>
+    <p>Les données produits devront provenir des sources communiquées par les marchands.</p>
+   </article>
+   <article class="card">
+    <div class="card-number">TRANSPARENCE</div>
+    <h3>Des liens identifiables.</h3>
+    <p>Les éventuels liens affiliés devront être présentés de manière transparente.</p>
+   </article>
+   <article class="card">
+    <div class="card-number">ACHAT</div>
+    <h3>Chez le marchand.</h3>
+    <p>Le parcours envisagé redirige l'utilisateur vers le site du partenaire pour son achat.</p>
+   </article>
+  </div>
+ </div>
 </section>
+
 <section class="section" id="contact">
-<div class="wrap">
-<div class="eyebrow">NoTime</div>
-<h2>Un projet, une idée, un partenariat ?</h2>
-<p>Nous sommes ouverts aux échanges autour de Quickute et des futurs projets NoTime.</p>
-<p>Pour le moment, notre canal public de présentation est notre espace GitHub.</p>
-<a class="cta" href="https://github.com/NJ-83/NoTime" target="_blank" rel="noopener noreferrer">Découvrir le projet NoTime</a>
-</div>
+ <div class="wrap">
+  <div class="contact-box">
+   <div class="eyebrow">Prenons contact</div>
+   <h2>Et si nous construisions quelque chose ensemble ?</h2>
+   <p class="lead">
+    Vous représentez une marque, un distributeur ou un réseau
+    d'affiliation ? Présentez-nous votre activité et vos solutions
+    de diffusion de catalogues. Nous serons ravis d'échanger.
+   </p>
+   <a class="contact-email"
+      href="mailto:najette.amara@gmail.com?subject=Contact%20professionnel%20NoTime%20-%20Quickute">
+      ✉ najette.amara@gmail.com
+   </a>
+   <p class="note">Contact professionnel NoTime · Quickute</p>
+  </div>
+ </div>
 </section>
 </main>
+
 <footer>
-<div class="wrap">
-<strong>NoTime</strong> — Innovation numérique<br>
-Quickute by NoTime · Projet en développement<br>
-© 2026 NoTime. Tous droits réservés.
-</div>
+ <div class="wrap">
+  <div class="footer-row">
+   <div>
+    <a class="logo" href="#accueil">NoTime<span>.</span></a>
+    <p>Quickute by NoTime · Projet en développement</p>
+   </div>
+   <div class="footer-links">
+    <a href="#vision">Notre vision</a>
+    <a href="#quickute">Quickute</a>
+    <a href="#partenaires">Partenariats</a>
+    <a href="#contact">Contact</a>
+   </div>
+  </div>
+  <p>© 2026 NoTime. Tous droits réservés.</p>
+  <p class="note">Mentions légales et politique de confidentialité à compléter avant mise en ligne publique.</p>
+ </div>
 </footer>
 </body>
 </html>
